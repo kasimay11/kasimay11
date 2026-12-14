@@ -13,6 +13,15 @@ Computer Engineering – 4th Year
 
 ---
 
+## 💼 Internship Experience
+**Ordu Metropolitan Municipality** – Software Development Intern
+
+**Projects developed during the internship:**
+- **Time Bank** – A platform where people exchange services using time as the unit of value instead of money  
+- **Library Automation System** – A system for managing library operations such as book records, members, and borrowing  
+
+---
+
 ## 💻 Technical Skills
 
 ### Programming Languages
@@ -54,6 +63,7 @@ I prioritize building strong fundamentals, maintaining a systematic workflow, an
 ---
 
 ## 🌍 Languages
+- Turkish – **Native**
 - English – **B2**
 
 ---
