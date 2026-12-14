@@ -70,3 +70,4 @@ I prioritize building strong fundamentals, maintaining a systematic workflow, an
 
 ## 📬 Contact
 - Email: **kasimay035@gmail.com**
+- LinkedIn: [linkedin.com/in/kasimay](https://www.linkedin.com/in/kasimay/)
